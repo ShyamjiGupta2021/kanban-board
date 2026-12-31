@@ -1,0 +1,21 @@
+*{
+   margin:0px;
+   padding:0px; 
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+p{
+    color: antiquewhite;
+}
+.c{
+    height:90vh;
+    width:33.3vw;
+    background-color: rgba(59, 92, 92, 0.377);
+    margin:10px;
+    
+}
+main{
+    display:flex;
+
+}
